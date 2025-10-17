@@ -1,0 +1,22 @@
+{
+  "name": "greetings-sender-express",
+  "version": "1.0.0",
+  "description": "A express app for greetings sender",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Lanz Ruiz",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.12.2",
+    "config": "^4.1.1",
+    "express": "^5.1.0",
+    "express-validator": "^7.2.1",
+    "mongoose": "^8.18.0",
+    "request": "^2.88.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
